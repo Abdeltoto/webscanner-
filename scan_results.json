@@ -1,0 +1,91 @@
+{
+  "url": "https://www.biena.com",
+  "domain": "www.biena.com",
+  "scan_date": "2025-11-15 22:53:06",
+  "ip_address": "148.113.172.125",
+  "geolocation": {
+    "pays": "Canada",
+    "ville": "Beauharnois",
+    "region": "Quebec",
+    "isp": "OVH SAS",
+    "organisation": "OVH Hosting, Inc",
+    "latitude": 45.3147,
+    "longitude": -73.8785
+  },
+  "http_status": 403,
+  "headers": {
+    "Date": "Sun, 16 Nov 2025 03:53:55 GMT",
+    "Content-Type": "text/html; charset=utf8",
+    "Content-Length": "146",
+    "Connection": "keep-alive",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Content-Type-Options": "nosniff",
+    "X-XSS-Protection": "1; mode=block",
+    "Server": "Prometheus",
+    "Pre-Cognitive-Push": "Enabled",
+    "Quantum-Flux-Capacity": "Omega",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Cache-Control": "public, no-cache",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "server": "Prometheus",
+  "ssl": {
+    "issuer": {
+      "countryName": "US",
+      "organizationName": "Let's Encrypt",
+      "commonName": "E7"
+    },
+    "subject": {
+      "commonName": "biena.com"
+    },
+    "version": 3,
+    "notBefore": "Oct 25 04:44:58 2025 GMT",
+    "notAfter": "Jan 23 04:44:57 2026 GMT",
+    "serialNumber": "05E04AA8634A1D52586026AFA0D4F3EC02E3"
+  },
+  "hostname": "vps-54132673.vps.ovh.ca",
+  "dns_records": {
+    "MX": [],
+    "NS": [],
+    "TXT": [],
+    "IPv6": []
+  },
+  "whois": {
+    "creation_date": "1999-02-09 05:00:00+00:00",
+    "domain_age": "26 ans et 9 mois",
+    "expiration_date": "2030-08-02 15:48:50+00:00",
+    "days_until_expiration": 1720,
+    "last_updated": "2021-11-16 13:26:12+00:00",
+    "registrar": "TUCOWS DOMAINS, INC.",
+    "registrar_url": [
+      "http://www.tucows.com",
+      "http://tucowsdomains.com"
+    ],
+    "privacy_protection": "Activée (Données masquées pour protection RGPD)",
+    "registrant": {
+      "name": "REDACTED FOR PRIVACY",
+      "organization": "REDACTED FOR PRIVACY",
+      "emails": [
+        "domainabuse@tucows.com",
+        "domains@rapidenet.ca"
+      ],
+      "address": "REDACTED FOR PRIVACY",
+      "city": "REDACTED FOR PRIVACY",
+      "state": "QC",
+      "country": "CA"
+    },
+    "status": [
+      "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+      "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+    ],
+    "name_servers": [
+      "NS3.SECURESOLUTIONWEB.CA",
+      "NS4.SECURESOLUTIONWEB.CA"
+    ],
+    "dnssec": "unsigned",
+    "whois_server": "whois.tucows.com"
+  },
+  "hosting_provider": [
+    "OVH"
+  ]
+}
